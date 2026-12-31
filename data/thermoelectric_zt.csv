@@ -1,0 +1,31 @@
+material,year,zT,lower_bound,temperature,kind,evidence,origin,paper
+CdIn2Te4 and variants,2018,1.0,yes,peak,peak,measured,screening: HT computation,https://doi.org/10.1021/jacs.8b04704
+p-type TaFeSb-based half-Heusler,2019,1.52,,973 K,peak,"measured (average 0.93, 300-973 K; efficiency 11.4%)",screening: HT computation,https://doi.org/10.1038/s41467-018-08223-5
+n-type Pb2Sb2S5,2021,1.0,yes,650 K,peak,computed,screening: ML + DFT,https://doi.org/10.1038/s41524-021-00645-y
+AMM'Q3 chalcogenides,2021,1.0,yes,about 600 K,peak,computed,screening: HT computation,https://doi.org/10.1038/s41524-021-00549-x
+Cu7Sn3S10,2021,0.6,yes,,peak,measured,screening: experimental HT,https://doi.org/10.1021/acs.chemmater.1c01856
+p-type Sc0.7Y0.3NiSb0.97Sn0.03,2022,0.5,,925 K,peak,measured,screening: ML + DFT,https://doi.org/10.1038/s41524-022-00723-9
+n-type Sc0.65Y0.3Ti0.05NiSb,2022,0.3,,778 K,peak,measured,screening: ML + DFT,https://doi.org/10.1038/s41524-022-00723-9
+MgV2Co3Sb3,2025,0.7,yes,900 K,peak,measured,screening: experimental HT,https://doi.org/10.1039/d5ta05156h
+high-entropy chalcogenides (best of three),2026,2.3,,473 K,peak,"measured (three compositions: 2.1 at 573 K, 2.3 at 473 K, 2.1 at 723 K)",screening: ML + DFT,https://doi.org/10.1002/adma.202515054
+Cu-doped PbSe0.6S0.4,2020,1.6,,873 K,peak,measured,screening: experimental HT,https://doi.org/10.34133/2020/1736798
+Ag-alloyed Cu3ErTe3,2020,1.0,,900 K,peak,measured (about 1),screening: HT computation,https://doi.org/10.1016/j.mtphys.2020.100180
+ErCuZnP2,2021,0.5,,800 K,peak,measured,screening: HT computation,https://doi.org/10.1039/d0mh01112f
+CuIn5Se8:I,2022,0.84,,850 K,peak,measured,screening: HT computation,https://doi.org/10.1021/jacs.1c13713
+nanostructured BiSbTe,2008,1.4,,373 K,peak,measured,"record, not from screening",https://doi.org/10.1126/science.1156446
+PbTe1-xSex,2011,1.8,,850 K,peak,measured,"record, not from screening",https://doi.org/10.1038/nature09996
+Cu2-xSe,2012,1.5,,1000 K,peak,measured,"record, not from screening",https://doi.org/10.1038/nmat3273
+PbTe-SrTe,2012,2.2,,915 K,peak,measured,"record, not from screening",https://doi.org/10.1038/nature11439
+SnSe crystal,2014,2.6,,923 K,peak,measured,"record, not from screening",https://doi.org/10.1038/nature13184
+hole-doped SnSe,2016,2.0,,773 K,peak,measured,"record, not from screening",https://doi.org/10.1126/science.aad3749
+PbTe-SrTe (non-equilibrium),2016,2.5,,923 K,peak,measured,"record, not from screening",https://doi.org/10.1038/ncomms12167
+"n-type Mg3(Sb,Bi)2",2016,1.51,,716 K,peak,measured,"record, not from screening",https://doi.org/10.1002/adma.201603955
+n-type SnSe,2018,2.8,,773 K,peak,measured,"record, not from screening",https://doi.org/10.1126/science.aaq1479
+SnS0.91Se0.09,2019,1.6,,873 K,peak,measured,"record, not from screening",https://doi.org/10.1126/science.aax5123
+SnSe (multiband),2021,1.9,,average,average,measured,"record, not from screening",https://doi.org/10.1126/science.abi8668
+polycrystalline SnSe,2021,3.1,,783 K,peak,measured,"record, not from screening",https://doi.org/10.1038/s41563-021-01064-6
+p-type PbTe (Na),2022,2.5,,773 K,peak,measured,"record, not from screening",https://doi.org/10.1039/d2ee01421a
+SnSe (lattice plainification),2023,2.2,,average 300-773 K,average,measured,"record, not from screening",https://doi.org/10.1126/science.adg7196
+GeTe + CuSbSe2,2024,2.6,,673 K,peak,measured,"record, not from screening",https://doi.org/10.1002/aenm.202400623
+AgSbTe2,2025,2.5,,673 K,peak,measured,"record, not from screening",https://doi.org/10.1038/s41467-024-55280-0
+Cmcm SnSe,2025,3.0,,average 673-923 K,average,measured,"record, not from screening",https://doi.org/10.1126/science.adt0831

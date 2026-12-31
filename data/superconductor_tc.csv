@@ -1,0 +1,37 @@
+material,year,tc_K,tc_low_K,lower_bound,pressure,class,evidence,paper
+YH10,2017,303,,,400 GPa,hydride,computed (Eliashberg),https://doi.org/10.1103/physrevlett.119.107001
+GaAsH6,2019,98,,,180 GPa,hydride,computed,https://doi.org/10.1103/physrevb.100.174506
+KScH12,2019,122,,,300 GPa,hydride,computed,https://doi.org/10.1103/physrevb.100.174506
+"Si-doped (3,3) nanotube",2021,28,,,ambient,other,computed,https://doi.org/10.1021/acs.jpclett.1c02000
+BaGa2,2022,0.36,,,ambient,other,measured (predicted 0.3-3.3 K),https://doi.org/10.1103/physrevb.105.214517
+Li2LaH17,2022,156,,,160 GPa,hydride,computed,https://doi.org/10.1103/physrevb.106.024519
+Li2ScH20,2022,242,,,300 GPa,hydride,computed,https://doi.org/10.1103/physrevb.106.024519
+PtHBe3,2022,17.8,,,ambient,hydride,computed (thermodynamically unstable),https://doi.org/10.1038/s41524-022-00817-4
+"XB3C3 (X = Ca, Sr, Ba)",2022,50,,,ambient or moderate,other,computed (about 50 K),https://doi.org/10.1103/physrevb.105.064516
+KPbB6C6,2023,88,,,ambient,other,computed (Eliashberg),https://doi.org/10.1021/jacs.2c10089
+Mg2B4N2 (2D),2023,21.8,,,ambient,other,computed,https://doi.org/10.1021/acs.nanolett.2c04420
+Ca4B10C13,2024,105,,,25-100 GPa,other,computed (about 101-109 K),https://doi.org/10.1103/physrevb.110.214106
+LaSc2H24,2024,331,,,250 GPa,hydride,computed (anharmonic),https://doi.org/10.1073/pnas.2401840121
+Li2NaH17,2024,357,,,220 GPa,hydride,computed,https://doi.org/10.1002/adfm.202418692
+Lu4H11N,2024,100,,,20 GPa,hydride,computed (metastable),https://doi.org/10.1038/s43246-024-00500-9
+Mg2IrH6,2024,160,,,ambient,hydride,computed (metastable),https://doi.org/10.1103/physrevlett.132.166001
+"Mg2XH6 (X = Rh, Ir, Pd, Pt)",2024,80,45,,ambient,hydride,computed (SCDFT and Eliashberg; 45-80 K),https://doi.org/10.1038/s41524-024-01214-9
+RbTlH3,2024,170,,,4 GPa,hydride,computed,https://doi.org/10.1002/advs.202408370
+SbC2H8,2024,73,,,100 GPa,hydride,computed,https://doi.org/10.1038/s41524-024-01490-5
+A2MM'H6 (15 stable),2025,18.7,,,ambient,hydride,computed (maximum of 15 thermodynamically stable compounds),https://doi.org/10.1063/5.0268667
+B4CN3,2025,24.08,,,5 GPa,other,computed (generative workflow),https://doi.org/10.1088/0256-307x/42/4/047301
+B5CN2,2025,15.93,,,ambient,other,computed (generative workflow),https://doi.org/10.1088/0256-307x/42/4/047301
+K2InCuH6,2025,92,,,0 GPa,hydride,computed (dynamically stable),https://doi.org/10.1103/2l5v-x76p
+Li2AgH6,2025,108.8,,,ambient,hydride,computed,https://doi.org/10.1038/s41467-025-63702-w
+Li2AuH6,2025,116.1,91.0,,ambient,hydride,"computed (91.0 K SCDFT, 116.1 K Eliashberg)",https://doi.org/10.1038/s41467-025-63702-w
+SrPb2Al2,2025,2.2,,,ambient,other,computed,https://doi.org/10.1088/1402-4896/adf420
+ThY2H24,2025,303,,,150 GPa,hydride,computed,https://doi.org/10.1103/physrevb.111.054505
+Li2BH6,2026,121.25,,,16 GPa,hydride,computed,https://doi.org/10.1103/xw5d-vsyg
+LiNaAgH6,2026,206.4,,,ambient,hydride,computed (Allen-Dynes; dynamically stable),https://doi.org/10.1088/0256-307x/43/1/010712
+LuC2H8,2026,99.5,,,200 GPa,hydride,computed,https://doi.org/10.1021/acs.jpcc.6c05103
+Mo-Nb-Ta alloys,2026,4.2,,yes,ambient,other,"measured (> 4.2 K; disordered bcc, not the predicted ordered phase)",https://doi.org/10.1038/s41524-026-02117-7
+Rb2B8C4,2026,34,,,ambient,other,computed (up to 34 K),https://doi.org/10.1039/d6tc00100a
+Sr2B5,2026,90,,,40 GPa,other,computed (about 90 K),https://doi.org/10.1103/b62f-sggp
+YSbH6,2026,118,,,50 GPa,hydride,computed (above hull),https://doi.org/10.1103/9f4v-4bvs
+Zr3ScRe8,2026,6.5,,,ambient,other,measured (synthesized),https://arxiv.org/abs/2604.23758
+cubic GNoME hydrides,2026,17,,,ambient,hydride,computed (maximum of 25 stable),https://doi.org/10.1038/s42005-026-02552-4

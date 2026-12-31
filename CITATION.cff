@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this resource list or the accompanying data, please cite it as below."
+title: "Awesome Generate-and-Screen Materials Discovery: a curated list of high-throughput screening and generate-and-screen studies of functional inorganic materials"
+type: dataset
+version: 0.1.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/usccolumbia/Awesome-generate-and-screening-materials-discovery"
+keywords: [high-throughput screening, generative models, inverse design, inorganic materials, density functional theory, machine learning interatomic potentials, autonomous laboratories, awesome list]
+authors:
+  - family-names: Hu
+    given-names: Jianjun
+    affiliation: "Department of Computer Science and Engineering, University of South Carolina"
